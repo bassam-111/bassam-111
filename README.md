@@ -1,7 +1,7 @@
 # Hi, I'm Bassam Zafar 👋
 
 **Operations Executive | BS Artificial Intelligence — COMSATS University Islamabad**
-**Islamabad, Pakistan · Remote-friendly**
+**Pakistan · Remote-friendly**
 
 I coordinate clients, vendors, and internal teams — and I build AI and automation tools that make that coordination faster and less manual.
 
@@ -22,6 +22,7 @@ I coordinate clients, vendors, and internal teams — and I build AI and automat
 - **[SLA Dashboard](https://github.com/bassam-111/sla-dashboard)** — Tracks whether support tickets meet first-response and resolution SLAs, with a CLI report and a Flask dashboard
 - **[Ops Deadline Tracker](https://github.com/bassam-111/ops-deadline-tracker)** — Classifies tasks as overdue, due today, due soon, or on track, and drafts follow-ups
 - **[Follow-Up Email Drafter](https://github.com/bassam-111/follow-up-email-drafter)** — Drafts follow-up emails from a task list, with a daily operations checklist
+- **[AI-Powered Student Assistant](https://github.com/bassam-111/ai-powered-student-assistant)** — Desktop learning assistant for question answering, concept explanations, note generation, and MCQ solving
 - **[Color Blast](https://github.com/bassam-111/color-blast)** — Mobile puzzle game built with Kivy for Android
 - **[Kaleidoscope Studio](https://github.com/bassam-111/kaleidoscope-studio)** — Interactive kaleidoscope visualisation with particle physics, built with vanilla JavaScript and HTML5 Canvas
 
