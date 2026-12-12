@@ -11,7 +11,7 @@ I coordinate clients, vendors, and internal teams — and I build AI and automat
 
 - **Operations:** main point of contact for 15+ active accounts; tracking and following up on 30+ open tasks and requests weekly; client and vendor liaison; case management; follow-up and documentation
 - **AI & Automation:** workflow automation, prompt engineering, LLM tools, NLP, deep learning
-- **Web & Data:** Python, Flask, JavaScript, HTML/CSS, SQL, Scikit-Learn, TensorFlow, NumPy, Pandas, Git/GitHub, Google Workspace, Trello
+- **Web & Data:** Python, Flask, JavaScript, HTML/CSS, SQL, Scikit-Learn, PyTorch, TensorFlow, NumPy, Pandas, Git/GitHub, Google Workspace, Trello
 - **AI tools:** ChatGPT, Claude AI
 
 ## Featured projects
@@ -21,7 +21,7 @@ I coordinate clients, vendors, and internal teams — and I build AI and automat
 - **[Loan Default Predictor](https://github.com/bassam-111/loan-default-predictor)** — Contribution: fork of Aliza Shahid's ML project (SHAP explanations, Streamlit demo); my pull request was merged by the owner in November 2026, with reproducible training and a model card. Listed as a contribution, not as my own project
 - **[Fake News Detection](https://github.com/bassam-111/fake-news-detection)** — NLP system using TF-IDF and ML classifiers, with a Flask web interface; reproducible sample metrics in the repo, historical accuracy claim marked unverified
 - **[AI-Powered Student Assistant](https://github.com/bassam-111/ai-powered-student-assistant)** — Local TF-IDF study assistant, no API key: retrieves answers from your own notes with source snippets, plus summaries, flashcards and MCQs
-- **[SLA Dashboard](https://github.com/bassam-111/sla-dashboard)** — Tracks whether support tickets meet first-response and resolution SLAs, with a CLI report and a Flask dashboard
+- **[Fashion CNN Classifier](https://github.com/bassam-111/fashion-cnn-classifier)** — PyTorch CNN trained from scratch on FashionMNIST: 87.96% test accuracy (55k train / 5k validation / 10k test), confusion matrix, saliency heatmaps and a Flask demo
 
 ## Currently
 
