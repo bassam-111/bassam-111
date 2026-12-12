@@ -16,11 +16,11 @@ I coordinate clients, vendors, and internal teams — and I build AI and automat
 
 ## Featured projects
 
+- **[YieldCraft Pro Showcase](https://github.com/bassam-111/yieldcraft-pro-showcase)** — Final-year project co-developed at COMSATS Islamabad: AI decision-support for Pakistani farmers with soil analysis, 122-crop recommendation, MILP fertilizer planning, FAO-56 irrigation, EfficientNet-B0 leaf disease detection, market/profit estimation and an Urdu/English voice advisor (Django REST, PostgreSQL, React; 2,913 backend tests, CI green)
 - **[Operations Control Tower](https://github.com/bassam-111/operations-control-tower)** — Flagship operations automation app (Flask + SQLite): intake, rule-based triage, SLA/deadline flags, follow-up drafts for human approval, dashboard and audit log. Rules vs TF-IDF evaluation on 80 synthetic labelled messages: rules 0.960 accuracy vs TF-IDF 0.640 — rules win on this small synthetic set, reported honestly in the repo
 - **[AI Operations Assistant](https://github.com/bassam-111/ai-operations-assistant)** — Local-first RAG over fictional ops SOPs: TF-IDF retrieval, cited extractive answers, low-confidence human review, no LLM/API key. Labelled eval on 48 fictional SOP questions: hit@1 0.9375
 - **[Loan Default Predictor](https://github.com/bassam-111/loan-default-predictor)** — Contribution: fork of Aliza Shahid's ML project (SHAP explanations, Streamlit demo); my pull request was merged by the owner in November 2026, with reproducible training and a model card. Listed as a contribution, not as my own project
 - **[Fake News Detection](https://github.com/bassam-111/fake-news-detection)** — NLP system using TF-IDF and ML classifiers, with a Flask web interface; reproducible sample metrics in the repo, historical accuracy claim marked unverified
-- **[AI-Powered Student Assistant](https://github.com/bassam-111/ai-powered-student-assistant)** — Local TF-IDF study assistant, no API key: retrieves answers from your own notes with source snippets, plus summaries, flashcards and MCQs
 - **[Fashion CNN Classifier](https://github.com/bassam-111/fashion-cnn-classifier)** — PyTorch CNN trained from scratch on FashionMNIST: 87.96% test accuracy (55k train / 5k validation / 10k test), confusion matrix, saliency heatmaps and a Flask demo
 
 ## Currently
