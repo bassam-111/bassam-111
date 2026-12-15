@@ -25,12 +25,12 @@ I build practical Python, NLP, and AI systems that reduce manual operations work
 
 ## Featured projects
 
-### [Operations Control Tower](https://github.com/bassam-111/operations-control-tower)
+### [Operations Control Tower](https://github.com/bassam-111/operations-control-tower) · [Live demo](https://operations-control-tower.onrender.com)
 A Flask + SQLite workflow that combines task intake, rule-based triage, SLA flags, human-approved follow-up drafts, audit logging, and CSV import/export.
 
 **Result:** 23 tests pass; held-out evaluation (25-message test split of 80 synthetic labelled operations messages) found rules 96% accurate versus TF-IDF at 64%.
 
-### [AI Operations Assistant](https://github.com/bassam-111/ai-operations-assistant)
+### [AI Operations Assistant](https://github.com/bassam-111/ai-operations-assistant) · [Live demo](https://ai-operations-assistant-43yq.onrender.com)
 A local-first retrieval assistant for fictional operations SOPs, with TF-IDF retrieval, cited answers, confidence-based escalation, and no external API dependency.
 
 **Result:** 48-question labelled evaluation: 93.75% hit@1 and 100% hit@3.
