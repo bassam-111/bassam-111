@@ -21,14 +21,14 @@ I build practical Python, NLP, and AI systems that reduce manual operations work
 
 ## Core stack
 
-`Python` `Flask` `SQLite` `Pandas` `Scikit-Learn` `PyTorch` `TensorFlow` `NumPy` `NLP` `TF-IDF` `Git` `GitHub Actions`
+`Python` `Flask` `SQLite` `Pandas` `Scikit-Learn` `PyTorch` `TensorFlow (FYP/coursework)` `NumPy` `NLP` `TF-IDF` `Git` `GitHub Actions`
 
 ## Featured projects
 
 ### [Operations Control Tower](https://github.com/bassam-111/operations-control-tower)
 A Flask + SQLite workflow that combines task intake, rule-based triage, SLA flags, human-approved follow-up drafts, audit logging, and CSV import/export.
 
-**Result:** 22 tests pass; held-out evaluation found rules 96% accurate versus TF-IDF at 64% on 80 synthetic labelled operations messages.
+**Result:** 22 tests pass; held-out evaluation (25-message test split of 80 synthetic labelled operations messages) found rules 96% accurate versus TF-IDF at 64%.
 
 ### [AI Operations Assistant](https://github.com/bassam-111/ai-operations-assistant)
 A local-first retrieval assistant for fictional operations SOPs, with TF-IDF retrieval, cited answers, confidence-based escalation, and no external API dependency.

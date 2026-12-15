@@ -8,7 +8,7 @@ A concise index of the strongest public work in my GitHub portfolio.
 
 **Build:** A Flask and SQLite workflow for intake, rule-based triage, SLA flags, human-approved follow-up drafts, audit logging, and CSV workflows.
 
-**Validation:** 22 tests pass. A held-out comparison on 80 synthetic operations messages measured rules at 96% accuracy versus TF-IDF at 64%.
+**Validation:** 22 tests pass. A held-out comparison (25-message test split of 80 synthetic operations messages) measured rules at 96% accuracy versus TF-IDF at 64%.
 
 **Lessons:** Domain rules can outperform a learned model on a small, specific dataset. Metrics are not a production accuracy claim.
 
@@ -32,7 +32,7 @@ A concise index of the strongest public work in my GitHub portfolio.
 
 **Build:** A two-person COMSATS final-year project using Django REST Framework, PostgreSQL, React, MILP planning, FAO-56 irrigation logic, and EfficientNet-B0 disease detection.
 
-**Validation:** 2,913 automated backend tests; backend and frontend CI was green on the documented run.
+**Validation:** 2,913 automated backend tests in the private main repository (not publicly verifiable from the showcase); backend and frontend CI was green on the documented run.
 
 **Limits:** The main application repository is private, so visitors should treat this showcase as documentation rather than a downloadable live system.
 
