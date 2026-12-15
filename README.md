@@ -43,6 +43,9 @@ A reproducible PyTorch image classifier trained on FashionMNIST, with an accurac
 
 **Result:** 87.96% test accuracy on 10,000 test images.
 
+### [Fake News Detection](https://github.com/bassam-111/fake-news-detection)
+An NLP classifier that flags likely fake news articles using TF-IDF features, served through a Flask API, with tests and reproducible sample evaluation. A historical 99.32% accuracy figure is unverified and is not claimed; see the repo README.
+
 ### Open-source contribution
 
 [Loan Default Predictor](https://github.com/Aliza-Shahid/loan-default-predictor) — contributed 11 tests, a SHAP waterfall display fix, and an MIT license. The change is in the upstream `main` branch ([commit d17341e](https://github.com/Aliza-Shahid/loan-default-predictor/commit/d17341e)).
