@@ -1,6 +1,6 @@
 # Hi, I'm Bassam Zafar 👋
 
-**AI & Automation Developer | Operations Executive | BS Artificial Intelligence — COMSATS University Islamabad**
+**AI & Automation Developer | Operations Executive | BS Artificial Intelligence (2023–2027) — COMSATS University Islamabad**
 
 Pakistan · Remote-friendly
 
@@ -45,7 +45,7 @@ A reproducible PyTorch image classifier trained on FashionMNIST, with an accurac
 
 ### Open-source contribution
 
-[Loan Default Predictor](https://github.com/bassam-111/loan-default-predictor) — contributed 11 tests, SHAP display fixes, license metadata, and reproducibility improvements. The owner merged the pull request upstream.
+[Loan Default Predictor](https://github.com/Aliza-Shahid/loan-default-predictor) — contributed 11 tests, a SHAP waterfall display fix, and an MIT license. The change is in the upstream `main` branch ([commit d17341e](https://github.com/Aliza-Shahid/loan-default-predictor/commit/d17341e)).
 
 ## Experience
 
@@ -58,6 +58,14 @@ A reproducible PyTorch image classifier trained on FashionMNIST, with an accurac
   - Achieved a 90% on-time resolution rate
 - **Event Coordinator — Event Horizon** · February 2022 – July 2023
   - Liaised across 20+ events and 100% on-schedule delivery
+
+## Education
+
+BS Artificial Intelligence — COMSATS University Islamabad, 2023–2027 (in progress)
+
+## A note on the numbers
+
+Evaluation figures above come from small, fictional or synthetic datasets. They are reproducible comparisons you can rerun yourself, not production accuracy claims.
 
 ## Open to
 

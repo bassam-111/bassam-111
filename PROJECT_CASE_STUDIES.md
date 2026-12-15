@@ -54,8 +54,8 @@ A concise index of the strongest public work in my GitHub portfolio.
 
 **Project:** Loan Default Predictor
 
-**Contribution:** 11 tests, SHAP display fixes, license metadata, and reproducibility improvements.
+**Contribution:** 11 tests, a SHAP waterfall display fix, and an MIT license.
 
-**Result:** The pull request was merged upstream.
+**Result:** The change is in the upstream `main` branch (commit d17341e).
 
-[Repository](https://github.com/bassam-111/loan-default-predictor)
+[Upstream repository](https://github.com/Aliza-Shahid/loan-default-predictor) · [Commit](https://github.com/Aliza-Shahid/loan-default-predictor/commit/d17341e)
