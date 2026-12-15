@@ -8,7 +8,7 @@ A concise index of the strongest public work in my GitHub portfolio.
 
 **Build:** A Flask and SQLite workflow for intake, rule-based triage, SLA flags, human-approved follow-up drafts, audit logging, and CSV workflows.
 
-**Validation:** 22 tests pass. A held-out comparison (25-message test split of 80 synthetic operations messages) measured rules at 96% accuracy versus TF-IDF at 64%.
+**Validation:** 23 tests pass. A held-out comparison (25-message test split of 80 synthetic operations messages) measured rules at 96% accuracy versus TF-IDF at 64%.
 
 **Lessons:** Domain rules can outperform a learned model on a small, specific dataset. Metrics are not a production accuracy claim.
 
