@@ -7,6 +7,7 @@ Pakistan · Remote-friendly
 I build practical Python, NLP, and AI systems that reduce manual operations work. I also bring real experience coordinating clients, vendors, internal teams, deadlines, and 30+ weekly operational requests.
 
 🌐 **Portfolio:** https://bassam-111.github.io/  
+📄 **Case studies:** https://github.com/bassam-111/bassam-111/blob/main/PROJECT_CASE_STUDIES.md  
 💼 **LinkedIn:** https://www.linkedin.com/in/bassamzafar/  
 📧 **Email:** bassamzafar802@gmail.com
 
@@ -68,4 +69,5 @@ A reproducible PyTorch image classifier trained on FashionMNIST, with an accurac
 
 - [LinkedIn](https://www.linkedin.com/in/bassamzafar/)
 - [Portfolio](https://bassam-111.github.io/)
+- [Project case studies](https://github.com/bassam-111/bassam-111/blob/main/PROJECT_CASE_STUDIES.md)
 - [Email](mailto:bassamzafar802@gmail.com)
